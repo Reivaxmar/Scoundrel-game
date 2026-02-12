@@ -1,5 +1,5 @@
-# Project title
-This is just a template for making projects. Feel free to use.
+# Scoundrel
+Scoundrel is a solitaire card game, where you are in a dungeon and must defeat enemies to pass.
 
 ## Usage
 ### Prerequisites
@@ -10,12 +10,10 @@ Just some basic stuff:
 ### Building the project
 You can download a zip file or use git:
 ```bash
-> mkdir ./project
-> cd ./project
 > git clone \
-    ADD_GIT_LINK \
-    project_name
-> cd project_name
+    https://github.com/Reivaxmar/Scoundrel-game \
+    Scoundrel
+> cd Scoundrel
 ```
 
 Great! Now that you have the project, you just need to build it:
@@ -23,7 +21,6 @@ Great! Now that you have the project, you just need to build it:
 > bash ./build.sh
 > make
 > ./proj
-Hello, world!
 ```
 
 Now your project should be up and running.
@@ -31,9 +28,9 @@ Now your project should be up and running.
 
 ## External libraries
 There is no need to have them installed, CMake will do it:
-- Dep1
-- Dep2
+- SFML, for all the graphics and media
+- TGUI, for the graphical interface
 
-## TODOs
+<!-- ## TODOs
 - [x] Implement hello world
-- [ ] Do everything else
+- [ ] Do everything else -->
